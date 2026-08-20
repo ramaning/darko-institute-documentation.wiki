@@ -1,4 +1,4 @@
-Welcome to the darko-institute-documentation wiki!
+Welcome to the Darko-Institute-Documentation wiki!
 
 This wiki contains step-by-step guides for installing, configuring, troubleshooting, and managing network engineering tools and technologies.
 
