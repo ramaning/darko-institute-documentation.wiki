@@ -6,11 +6,6 @@ This guide explains how to install and configure GNS3 on Ubuntu 24.04.
 
 ### ## Requirements
 
-Test CLI
-```bash
-apt update
-```
-
 Before starting, ensure that you have:
 
 * Ubuntu Server or Ubuntu Desktop
