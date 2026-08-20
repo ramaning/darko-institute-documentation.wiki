@@ -13,7 +13,17 @@ Before starting, ensure that you have:
 * Administrator or sudo access
 * Minimum recommended CPU and RAM resources
 
-Before installing anything, check:
+Before installing anything, run updates and run some check:
+
+Open the terminal and run:
+
+## ## Step 1: Update the System
+```bash
+sudo apt update
+sudo apt upgrade -y
+sudo reboot
+```
+After reboot, run the following commands:
 
 ```bash
 lsb_release -a
@@ -29,31 +39,38 @@ Also check that your root filesystem is writable:
 ```bash
 mount | grep ' / '
 ```
-
-## ## Step 1: Update the System
-
-Open the terminal and run:
-
+Then test:
 ```bash
-sudo apt update && sudo apt upgrade -y
+sudo touch /opt/testfile
+sudo rm /opt/testfile
 ```
+If this test fails, stop and fix the filesystem issue before continuing.
 
-Wait for the update to complete.
 
 ## ## Step 2: Install Required Dependencies
 
 Install the required packages:
 
 ```bash
-
 sudo apt install -y python3 python3-pip
-
 ```
 
 ## ## Step 3: Install GNS3
+Install required basic packages
 
-Install the required GNS3 components according to the installation method being used.
-
+Run:
+```bash
+sudo apt install -y \
+curl \
+wget \
+software-properties-common \
+ca-certificates \
+gnupg \
+python3 \
+python3-pip \
+python3-venv \
+python3-setuptools
+```
 ## Step 4: Verify the Installation
 
 Run the following command:
