@@ -87,9 +87,9 @@ Update the package list:
 sudo apt update
 ```
 Before installing, check what version is available:
----bash
+```bash
 apt-cache policy gns3-server
----
+```
 
 ## Step 4: Verify the Installation
 
