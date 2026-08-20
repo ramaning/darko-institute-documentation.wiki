@@ -71,9 +71,30 @@ python3-pip \
 python3-venv \
 python3-setuptools
 ```
+Check Python again:
+```bash
+python3 --version
+```
+You should have Python 3.9 or newer for GNS3 3.x.
+
+Add the GNS3 Version 3 repository
+Add the GNS3 PPA:
+```bash
+sudo add-apt-repository ppa:gns3/ppa-v3 -y
+```
+Update the package list:
+```bash
+sudo apt update
+```
+Before installing, check what version is available:
+---bash
+apt-cache policy gns3-server
+---
+
 ## Step 4: Verify the Installation
 
 Run the following command:
+sudo add-apt-repository ppa:gns3/ppa-v3 -y
 
 ```bash
 gns3server --version
