@@ -21,8 +21,6 @@ Open the terminal and run:
 
 sudo apt update && sudo apt upgrade -y
 
-<img width="862" height="142" alt="image" src="https://github.com/user-attachments/assets/48f0043e-7186-46e7-9c60-333892e740aa" />
-
 ```
 
 Wait for the update to complete.
