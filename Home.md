@@ -12,6 +12,7 @@ This wiki contains step-by-step guides for installing, configuring, troubleshoot
 * [Common GNS3 Errors and Solutions](Common-GNS3-Errors-and-Solutions)
 
 ### Network Automation
+
 * [Ansible Network Automation](Ansible Network Automation)
 
 ### Docker
