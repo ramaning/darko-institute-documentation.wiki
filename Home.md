@@ -13,7 +13,7 @@ This wiki contains step-by-step guides for installing, configuring, troubleshoot
 
 ### Network Automation
 
-* [Ansible Network Automation](Ansible Network Automation)
+* [Ansible Network Automation](Ansible-Network-Automation)
 
 ### Docker
 
