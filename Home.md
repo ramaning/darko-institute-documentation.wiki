@@ -11,6 +11,9 @@ This wiki contains step-by-step guides for installing, configuring, troubleshoot
 * [How to Configure GNS3 Server](How-to-Configure-GNS3-Server)
 * [Common GNS3 Errors and Solutions](Common-GNS3-Errors-and-Solutions)
 
+### Network Automation
+* [Ansible Network Automation](Ansible Network Automation)
+
 ### Docker
 
 * [How to Install Docker on Ubuntu](How-to-Install-Docker-on-Ubuntu)
