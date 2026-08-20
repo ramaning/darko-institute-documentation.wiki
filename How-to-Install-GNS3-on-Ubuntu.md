@@ -13,14 +13,29 @@ Before starting, ensure that you have:
 * Administrator or sudo access
 * Minimum recommended CPU and RAM resources
 
+Before installing anything, check:
+
+```bash
+lsb_release -a
+```
+
+Check the Python version:
+```bash
+python3 --version
+```
+GNS3 version 3.x requires Python 3.9 or later.
+
+Also check that your root filesystem is writable:
+```bash
+mount | grep ' / '
+```
+
 ## ## Step 1: Update the System
 
 Open the terminal and run:
 
 ```bash
-
 sudo apt update && sudo apt upgrade -y
-
 ```
 
 Wait for the update to complete.
