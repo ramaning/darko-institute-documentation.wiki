@@ -7,7 +7,6 @@ This wiki contains step-by-step guides for installing, configuring, troubleshoot
 ### GNS3
 
 * [How to Install GNS3 on Ubuntu](How-to-Install-GNS3-on-Ubuntu)
-* [How to Install GNS3 on Windows](How-to-Install-GNS3-on-Windows)
 * [How to Configure GNS3 Server](How-to-Configure-GNS3-Server)
 * [Common GNS3 Errors and Solutions](Common-GNS3-Errors-and-Solutions)
 
