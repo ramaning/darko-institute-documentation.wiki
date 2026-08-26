@@ -61,6 +61,7 @@ You can move the node around the workspace by clicking and dragging it to anothe
 For example:
 ![alt](https://github.com/ramaning/darko-institute-documentation/blob/main/image/image.png?raw=true)
 ![alt](https://github.com/ramaning/darko-institute-documentation/blob/main/image/Screenshot%202026-08-26%20140337.png?raw=true)
+![alt](https://github.com/ramaning/darko-institute-documentation/blob/main/image/Screenshot%202026-08-26%20142813.png?raw=true)
 
 **Step 6: Rename the Node**
 
