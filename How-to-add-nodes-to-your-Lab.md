@@ -59,7 +59,7 @@ After dragging the device onto the workspace:
 
 You can move the node around the workspace by clicking and dragging it to another location.
 For example:
-![alt](url)
+![alt](https://github.com/ramaning/darko-institute-documentation/blob/main/image/image.png?raw=true)
 
 **Step 6: Rename the Node**
 
