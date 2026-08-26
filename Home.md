@@ -9,6 +9,7 @@ This wiki contains step-by-step guides for installing, configuring, troubleshoot
 * [How to Install GNS3 on Ubuntu](How-to-Install-GNS3-on-Ubuntu)
 * [How to Configure GNS3 Server](How-to-Configure-GNS3-Server)
 * [Common GNS3 Errors and Solutions](Common-GNS3-Errors-and-Solutions)
+* [How to add Nodes to your Lab](How-to-add-nodes-to-your-Lab)
 
 ### Network Automation
 
