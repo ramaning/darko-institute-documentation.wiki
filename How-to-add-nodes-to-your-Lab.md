@@ -18,6 +18,7 @@ _**Note: Make sure you are working inside your assigned lab. Do not modify anoth
 * Click the link provided to access your respective GNS3 lab.
 
 **Step 2: Open Your GNS3 Lab**
+
 After clicking the lab link, you will be redirected to your assigned GNS3 environment.
 You should see the GNS3 Web Interface displaying your lab project.
 Before making any changes, confirm that:
