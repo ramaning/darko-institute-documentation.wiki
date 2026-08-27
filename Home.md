@@ -4,6 +4,10 @@ This wiki contains step-by-step guides for installing, configuring, troubleshoot
 
 ## Available Guides
 
+### Darko Institute Learning Management System
+
+* [How to login to the LMS](How-to-login-to-the-LMS)
+
 ### GNS3
 
 * [How to Install GNS3 on Ubuntu](How-to-Install-GNS3-on-Ubuntu)
